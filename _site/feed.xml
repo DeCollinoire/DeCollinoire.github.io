@@ -1,1 +1,20 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-03-30T15:59:20+02:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Melvin Blackhammar</title><subtitle>Electrical Engineering Student at KTH</subtitle></feed>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://decollinoire.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://decollinoire.github.io/" rel="alternate" type="text/html" /><updated>2026-12-01T18:31:09+01:00</updated><id>https://decollinoire.github.io/feed.xml</id><title type="html">Melvin Blackhammar</title><subtitle>Electrical Engineering Student at KTH</subtitle><entry><title type="html">Testing.</title><link href="https://decollinoire.github.io/2026/04/21/post2.html" rel="alternate" type="text/html" title="Testing." /><published>2026-04-21T17:00:00+02:00</published><updated>2026-04-21T17:00:00+02:00</updated><id>https://decollinoire.github.io/2026/04/21/post2</id><content type="html" xml:base="https://decollinoire.github.io/2026/04/21/post2.html"><![CDATA[<article class="post-content">
+
+  <p>Typography is often the silent partner in journalism. While the words carry the weight of the facts, the typeface carries the weight of the institution. This is why ...bla bla This is why ...bla bla This is why ...bla bla This is why ...bla bla</p>
+
+<h3>The Digital Transition</h3>  
+  <p>As news moved from ink to pixels, the challenge became maintaining that "authoritative" feel...</p>
+
+  <blockquote>
+    "A well-chosen font doesn't just display information; it builds a brand's reputation with every character."
+  </blockquote>
+
+  <p>When you build your Jekyll blog, remember that your choice of HTML structure is just as important as your CSS.</p>
+
+</article>
+
+<hr class="post-divider">
+<nav class="post-nav">
+  
+  
+</nav>]]></content><author><name>Melvn Blackhammar.</name></author><summary type="html"><![CDATA[In an era of loud information, I wanted to claim a space of my own.]]></summary></entry></feed>

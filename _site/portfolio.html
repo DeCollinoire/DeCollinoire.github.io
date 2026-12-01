@@ -25,21 +25,59 @@
 
     <section class="hero-spacer">
         <div class="hero-container">
-            <h1 class="terminal-text">loading portfolio...</h1>
+            <h1 class="terminal-text">portfolio loaded...</h1>
         </div>
     </section>
     
     <div class="main-content-wrapper">
         <div id="main-content">
-            <h1>Hello and welcome to my project page!</h1>
-This is what I am working on right now:
+            <h1>Welcome to my project page!</h1>
+<p>
+    Here are the projects I'm most proud of or most absorbed in at the moment, from machine learning theory to robotics and hardware. The source code for most of them live happy lives over at <a class="simple-link" href="https://github.com/DeCollinoire?tab=repositories">GitHub</a>.
+</p>
 
 <h1> First Order Optimization Methods for Machine Learning - Bachelor's Thesis (<i>Kanditatexamensarbete</i>) </h1>
-Supervised by Carlo Fischione, Prof. at KTH, and Seyedamirreza Kazemi, PhD.
+<p><i>KTH Royal Institute of Technology, Spring 2026</i></p>
+<p>
+    Supervised by Carlo Fischione, Prof. at KTH, and Seyedamirreza Kazemi, PhD.
+</p>
+<p>
+    Almost every modern neural network is trained with some variant of gradient descent, yet the variants can behave very differently. In this thesis I analyzed Stochastic Gradient Descent (SGD) and three of its best-known relatives, Momentum, Nesterov and Adam, in the context of deep neural networks.
+</p>
+<p>
+    To get a feel for how they really work, we implemented the algorithms from scratch in Python rather than relying on existing libraries, and used them to investigate convergence rates in high-dimensional settings. Writing every update rule ourselves (besides spending like 5 months on just analyzing these methods) made the conceptual differences much clearer: how momentum smooths the path, why Nesterov's look-ahead helps, and what Adam's adaptive step sizes gives and takes.
+</p>
+<p><i>Tools: Python, from-scratch implementations of SGD, Momentum, Nesterov and Adam.</i></p>
+
+<h1> KTH EdgeAI Robotics Challenge </h1>
+<p><i>KTH Royal Institute of Technology, Fall 2026 (ongoing)</i></p>
+<p>
+    I'm currently competing in a multi-agent search-and-rescue challenge in which several robots must cooperate to find targets, using edge computing nodes. The problem combines perception, coordination between agents and computation that has to run on limited hardware close to the robots rather than in the cloud. Those are the same constraints real search-and-rescue systems face.
+</p>
+<p>
+    Read more about the challenge here: <a class="simple-link" href="https://dongjw-hit.github.io/kth-edgeai-robotics-challenge/resources.html">KTH EdgeAI Robotics Challenge</a>.
+</p>
+<p><i>Tools: Python, ROS2, Gazebo / RViz</i></p>
 
 <h1> The Podcast Translator: From Voice to Voice </h1>
-An attempt at using a combination of transcription, translation and voice synthetization to retain as much as possible of the original content - in another language! I can finally listen to my favorite podcast while practicing french!
+<p><i>Personal project</i></p>
+<p>
+    An attempt at using a combination of transcription, translation and voice synthesis to retain as much as possible of the original content, in another language! I can finally listen to my favorite podcast while practicing French!
+</p>
+<p>
+    The pipeline turns a spoken episode into text, translates it, and then generates speech in the target language. The hard part is preserving what makes a podcast worth listening to: the natural flow, the tone and the personality of the speakers, and not just the words.
+</p>
+<p><i>Tools: Python, Whisper (OpenAI), ChatGPT API (OpenAI), <a class="simple-link" href="https://github.com/coqui-ai/TTS">Coqui.ai TTS</a>.</i></p>
 
+
+<h1> Construction of a Magnetic Accelerator </h1>
+<p><i>Project course, KTH Royal Institute of Technology, Spring 2024</i></p>
+<p>
+    The task was to design and build a magnetic accelerator that keeps a steel ball moving at the highest possible constant speed while using only a limited amount of energy. That makes it a strict trade-off between speed, energy and control.
+    I was responsible for the software, the simulation and the hardware integration. Bringing the code, electronics and mechanics together on the physical rig was the most instructive part of the project.
+</p>
+
+<p><i>Skills: simulation, embedded software, systems integration, and lots of teamwork!</i></p>
 
         </div>
     </div>
